@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0000",
+    "start": 0.584,
+    "end": 30.557,
+    "text": "Hello cả nhà hôm nay mình xin chia sẻ món gà kho tàu xì để làm món này chúng ta nên mua phần thịt đùi cho ngon nhé cả nhà trước tiên chúng ta chặt thịt đùi gà hành 3 khúc trong lòng cao xứa trong một muỗng canh nước tương nhà một muỗng canh nước xì dầu một muỗng canh đường trắng nửa muỗng tiêu một muỗng tương ớt sau đó trộn đều vừa ướp gà trong 40 phút có một cái chảo dầu nóng cho hành lá cắt khúc vào xào để lấy dầu hành sau đó gắp bỏ hành lá đi và cho gà vào xào cho đến khi gà xong thịt lại tiếp theo chúng ta pha một chén nước sốt theo Giống y công thức ướp gà Lúc nãy rồi cho vào rang tiếp cùng gà rang lưỡi vừa cho gà chín và nước xịt lại trở thành lá khá nhỏ lên trên thế là xong Chúc cả nhà ngon miệng",
+    "vocab": [
+      {
+        "term": "gà kho tàu xì",
+        "translation": "chicken braised with fermented black beans",
+        "core": true
+      },
+      {
+        "term": "thịt đùi gà",
+        "translation": "chicken thigh meat",
+        "core": true
+      },
+      {
+        "term": "ướp gà",
+        "translation": "marinate the chicken",
+        "core": true
+      },
+      {
+        "term": "dầu hành",
+        "translation": "scallion-infused oil",
+        "core": false
+      },
+      {
+        "term": "nước sốt",
+        "translation": "sauce",
+        "core": true
+      }
+    ]
+  }
+]

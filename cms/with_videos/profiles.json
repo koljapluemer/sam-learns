@@ -44,6 +44,21 @@
       "maxDurationSeconds": 180,
       "queueSize": 30,
       "enabled": true
+    },
+    {
+      "languageCode": "vie",
+      "youtubeLanguage": "vi",
+      "languageName": "Vietnamese",
+      "regionCodes": ["VN"],
+      "queries": [
+        "công thức nấu ăn nhanh", "một ngày của tôi", "động vật thú vị",
+        "địa điểm đẹp", "cách làm", "câu chuyện ngắn"
+      ],
+      "excludeTerms": ["chính trị", "tin tức", "reaction", "tổng hợp thiếu nhi"],
+      "minDurationSeconds": 20,
+      "maxDurationSeconds": 180,
+      "queueSize": 30,
+      "enabled": true
     }
   ]
 }

@@ -13,7 +13,7 @@ from download import RateLimited, pick_subtitle_track, yt_dlp
 from extract_vocab import build_request_body, clean_vocab
 from pipeline import invalidate
 from screening import cosine, diverse_selection, metadata_reasons, transcript_reasons
-from youtube import _seconds
+from youtube import _negative_query, _seconds
 
 
 class SubtitleTests(unittest.TestCase):
@@ -95,6 +95,9 @@ class AsrTests(unittest.TestCase):
 class UtilityTests(unittest.TestCase):
     def test_youtube_duration(self):
         self.assertEqual(_seconds("PT2M3S"), 123)
+
+    def test_negative_query_quotes_phrases(self):
+        self.assertEqual(_negative_query(["tin tức", "reaction"]), '-"tin tức" -reaction')
 
     def test_invalidation_respects_dependencies(self):
         with tempfile.TemporaryDirectory() as temp:

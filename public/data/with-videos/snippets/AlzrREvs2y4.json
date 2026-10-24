@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0000",
+    "start": 0.0,
+    "end": 20.48,
+    "text": "Bạn có tin rằng dưới lòng đất Việt Nam tồn tại một hành tinh thù nhỏ? Hang Sơn Đoòng là hang động tự nhiên lớn nhất thế giới, bên trong có cả rừng nguyên sinh, sông ngầm và hệ thống thời tiết riêng. Đứng trong hang mà cảm giác như đang đứng giữa một thế giới khác, nơi con người chỉ là sinh vật bé nhỏ. Bạn có dám chinh phục hành tinh dưới lòng đất này không?",
+    "vocab": [
+      {
+        "term": "dưới lòng đất",
+        "translation": "underground; beneath the earth",
+        "core": true
+      },
+      {
+        "term": "hang động tự nhiên lớn nhất thế giới",
+        "translation": "the world’s largest natural cave",
+        "core": true
+      },
+      {
+        "term": "rừng nguyên sinh",
+        "translation": "primeval forest",
+        "core": true
+      },
+      {
+        "term": "sông ngầm",
+        "translation": "underground river",
+        "core": true
+      },
+      {
+        "term": "chinh phục",
+        "translation": "conquer; explore and overcome",
+        "core": false
+      }
+    ]
+  }
+]

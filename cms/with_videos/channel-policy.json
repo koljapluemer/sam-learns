@@ -10,6 +10,24 @@
       "note": ""
     },
     {
+      "channelId": "UCJTnlMVt7m2rD3FyYYApswQ",
+      "channelName": "Bạch Hoàng Travel",
+      "state": "trusted",
+      "languageCodes": [
+        "vie"
+      ],
+      "note": ""
+    },
+    {
+      "channelId": "UCUT3ekRl_K2rXUI6Gvs79Ag",
+      "channelName": "Cổ Tích Cuộc Sống",
+      "state": "blocked",
+      "languageCodes": [
+        "vie"
+      ],
+      "note": ""
+    },
+    {
       "channelId": "UCqpPpstVqRduV6PaBglaiaw",
       "channelName": "Daya's Language Corner",
       "state": "trusted",

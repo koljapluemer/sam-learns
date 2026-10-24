@@ -35,13 +35,18 @@ def _seconds(duration: str) -> int:
     return hours * 3600 + minutes * 60 + seconds
 
 
+def _negative_query(terms: list[str]) -> str:
+    """Multi-word terms are quoted, otherwise only their first word would be excluded."""
+    return " ".join(f'-"{term}"' if " " in term else f"-{term}" for term in terms)
+
+
 def discover(profile: LanguageProfile, max_raw: int = 180) -> list[dict]:
     ids: list[str] = []
     seen: set[str] = set()
     regions = profile.regionCodes or [""]
     for index, query in enumerate(profile.queries):
         region = regions[index % len(regions)]
-        negative = " ".join(f"-{term}" for term in profile.excludeTerms)
+        negative = _negative_query(profile.excludeTerms)
         params = {
             "part": "id", "type": "video", "q": f"{query} {negative}".strip(),
             "maxResults": 25, "order": "relevance", "safeSearch": "strict",
